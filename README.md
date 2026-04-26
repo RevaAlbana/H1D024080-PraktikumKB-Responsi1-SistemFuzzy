@@ -1,5 +1,4 @@
----
-**Dibuat oleh:** Moh.Reva Aulia Al-Bana
+**Nama:** Moh.Reva Aulia Al-Bana
 **NIM:** H1D024080
 
 # 🎓 Sistem Logika Fuzzy: Penentuan Kelayakan Keringanan UKT
